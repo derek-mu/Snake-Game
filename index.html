@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>貪吃蛇</title>
+  <meta name="description" content="一個可在桌機與手機遊玩的貪吃蛇小遊戲">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="app" aria-label="貪吃蛇遊戲">
+    <section class="game-shell">
+      <div class="hud" aria-label="遊戲資訊">
+        <div>
+          <span class="label">分數</span>
+          <strong id="score">0</strong>
+        </div>
+        <div>
+          <span class="label">最高分</span>
+          <strong id="bestScore">0</strong>
+        </div>
+        <div>
+          <span class="label">速度</span>
+          <strong id="speed">1</strong>
+        </div>
+      </div>
+
+      <div class="board-wrap">
+        <canvas id="board" width="560" height="560" aria-label="貪吃蛇遊戲畫面"></canvas>
+        <div class="overlay" id="overlay">
+          <h1>貪吃蛇</h1>
+          <p id="message">按開始或方向鍵開始遊戲</p>
+          <button class="primary-action" id="startButton" type="button">開始遊戲</button>
+        </div>
+      </div>
+
+      <div class="controls" aria-label="遊戲控制">
+        <button id="pauseButton" type="button">暫停</button>
+        <button id="restartButton" type="button">重新開始</button>
+      </div>
+
+      <div class="touch-pad" aria-label="手機方向控制">
+        <button class="up" type="button" data-direction="up" aria-label="向上">▲</button>
+        <button class="left" type="button" data-direction="left" aria-label="向左">◀</button>
+        <button class="right" type="button" data-direction="right" aria-label="向右">▶</button>
+        <button class="down" type="button" data-direction="down" aria-label="向下">▼</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="./game.js"></script>
+</body>
+</html>
